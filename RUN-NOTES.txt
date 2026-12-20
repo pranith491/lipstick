@@ -1,0 +1,9 @@
+START
+1. MySQL local: create database bicky_lipstick_shop; update username/password in backend/src/main/resources/application.properties.
+2. Run backend from backend folder: mvn spring-boot:run
+3. Open frontend/index.html with VS Code Live Server.
+4. Create account, login, then use Book Now or Buy Now.
+DOCKER
+From project root run: docker compose up --build
+Frontend: open frontend/index.html using Live Server. Backend API runs at http://localhost:8080.
+Java 17 and Maven required for local backend run.
